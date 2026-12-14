@@ -126,8 +126,6 @@ jobs:
           python-version: "3.12"
       - name: Install Python dependencies
         run: pip install chambercourt
-      - name: Build
-        run: make dist
       - name: Build the RISC OS distribution
         run: ./dist-riscos
       - name: Upload the RISC OS distribution
