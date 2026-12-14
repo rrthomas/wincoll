@@ -27,6 +27,7 @@ jobs:
     name: Make binary release
     needs: source-release
     strategy:
+      fail-fast: false
       matrix:
         # Use oldest available Ubuntu for greatest compatibility of
         # resulting binary.
